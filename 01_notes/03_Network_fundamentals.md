@@ -286,3 +286,25 @@ Check routing information:
 ```bash
 ip route
 ```
+
+Public IP Address
+
+A public IP address is globally routable and can be used to communicate over the internet.
+Public IP addresses are generally assigned by an ISP or cloud provider.
+
+Example:
+
+Public IP : 203.0.113.10
+
+Public IP Address 
+
+A private Ip address cannot be accesed by the internet 
+
+Example:
+
+Public IP : 203.0.113.10
+
+
+
+
+
