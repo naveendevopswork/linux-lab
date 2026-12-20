@@ -296,14 +296,15 @@ Example:
 
 Public IP : 203.0.113.10
 
-Public IP Address 
+Priavte IP Address 
 
 A private Ip address cannot be accesed by the internet 
 
 Example:
 
-Public IP : 203.0.113.10
+Private IP : 192.168.10.1
 
+remeber: most of the private ips starts with 192.168.0.1, 172.10.1.0,  10.1.01.1 like these sequences
 
 
 
